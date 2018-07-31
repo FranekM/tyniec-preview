@@ -46,7 +46,9 @@
 
             let loader = new THREE.OBJLoader(manager);
             loader.load('models/tyniec.obj', function (object) {
-                let mat = new THREE.MeshNormalMaterial()
+                let mat = new THREE.MeshNormalMaterial({
+                    side: THREE.DoubleSide
+                })
                 let mesh = new THREE.Mesh(object.children[0].geometry, mat)
                 scene.add(mesh)
             });
