@@ -1,3 +1,8 @@
+/*
+ * Part of three.js - https://github.com/mrdoob/three.js
+ * Copyright © 2010-2018 three.js authors
+ * Released under the MIT License: https://github.com/mrdoob/three.js/blob/r95/LICENSE
+ */
 /**
  * @author qiao / https://github.com/qiao
  * @author mrdoob / http://mrdoob.com
